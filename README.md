@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/34d399/JoaoVictorDevv" alt="Gráfico de contribuições" width="100%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoVictorDevv&bg_color=0b1c24&color=cfe3e4&line=34d399&point=ffffff&area=true&hide_border=true" alt="Gráfico de contribuições" width="100%">
 </p>
 
 <h3 align="center">Tecnologias e Ferramentas</h3>
