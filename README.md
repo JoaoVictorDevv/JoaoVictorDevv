@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoVictorDevv&bg_color=0b1c24&color=cfe3e4&line=34d399&point=ffffff&area=true&area_color=34d399&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20do%20Jo%C3%A3o" alt="Gráfico de contribuições" width="100%">
+  <img src="https://ghchart.rshah.org/34d399/JoaoVictorDevv" alt="Gráfico de contribuições" width="100%">
 </p>
 
 <h3 align="center">Tecnologias e Ferramentas</h3>
@@ -25,6 +25,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/joaovictoraguiardev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:joaovictoraguiardev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://joaovictoraguiar.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B0B0B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
 </p>
 
 <h4 align="center">Cursando Análise e Desenvolvimento de Sistemas na Estácio · Formações em andamento na OneBitCode</h4>
